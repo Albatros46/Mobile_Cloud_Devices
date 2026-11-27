@@ -1,0 +1,15 @@
+target/
+node_modules/
+apps/
+*.apk
+*.part
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+*.log
+.env*
+.cache/
+.DS_Store

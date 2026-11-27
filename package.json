@@ -1,0 +1,13 @@
+{
+  "name": "mobile-cloud-devices-server",
+  "private": true,
+  "description": "The Appium server with its Android driver, pinned for this project",
+  "scripts": {
+    "appium": "appium --port 4723 --address 127.0.0.1",
+    "doctor:android": "appium driver doctor uiautomator2"
+  },
+  "devDependencies": {
+    "appium": "3.9.0",
+    "appium-uiautomator2-driver": "8.7.3"
+  }
+}
